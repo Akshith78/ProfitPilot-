@@ -1,0 +1,343 @@
+.services-page {
+  min-height: 100vh;
+  color: #141414;
+  background: #fff;
+}
+
+.services-topbar {
+  display: flex;
+  min-height: 72px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 14px clamp(22px, 6vw, 72px);
+  border-bottom: 1px solid #e8e8e8;
+}
+
+.services-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  color: #151515;
+  font-family: "IBM Plex Mono", ui-monospace, monospace;
+  font-size: 11px;
+  letter-spacing: .18em;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.services-brand-mark {
+  display: grid;
+  width: 36px;
+  height: 36px;
+  place-items: center;
+  border: 1px solid #171717;
+  border-radius: 9px;
+  font-family: "Chakra Petch", sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.services-navigation {
+  display: flex;
+  align-items: center;
+  gap: clamp(14px, 2.5vw, 32px);
+}
+
+.services-navigation a {
+  color: #444;
+  font-size: 12px;
+  text-decoration: none;
+}
+
+.services-navigation a:hover { color: #111; }
+
+.services-navigation button {
+  min-height: 42px;
+  padding: 0 22px;
+  border: 1px solid #111;
+  border-radius: 999px;
+  color: #111;
+  background: #ffe500;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.services-main {
+  width: min(1120px, 100%);
+  margin: 0 auto;
+  padding: clamp(62px, 8vw, 100px) 28px 64px;
+}
+
+.services-heading {
+  max-width: 760px;
+  margin: 0 auto 46px;
+  text-align: center;
+}
+
+.services-eyebrow {
+  margin: 0;
+  color: #444;
+  font-family: "IBM Plex Mono", ui-monospace, monospace;
+  font-size: 11px;
+  letter-spacing: .12em;
+}
+
+.services-heading h1 {
+  margin: 16px 0;
+  color: #111;
+  font-size: clamp(38px, 5.5vw, 62px);
+  font-weight: 600;
+  letter-spacing: -.055em;
+  line-height: 1.08;
+}
+
+.services-heading > p:last-child {
+  max-width: 680px;
+  margin: 0 auto;
+  color: #555;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.services-carousel {
+  position: relative;
+  padding: 0 42px;
+}
+
+.services-carousel-viewport {
+  overflow: hidden;
+  padding: 20px 0 30px;
+}
+
+.services-carousel-track {
+  display: flex;
+  margin-left: -20px;
+  touch-action: pan-y pinch-zoom;
+}
+
+.services-carousel-slide {
+  min-width: 0;
+  flex: 0 0 33.333%;
+  padding-left: 20px;
+}
+
+.service-plan {
+  position: relative;
+  display: flex;
+  min-height: 460px;
+  flex-direction: column;
+  padding: 28px 24px;
+  border: 1px solid #d5d5d5;
+  background: #fff;
+}
+
+.service-plan-recommended {
+  border-color: #b6d9f3;
+  background: #fbfdff;
+}
+
+.service-recommendation {
+  margin: -28px -24px 24px;
+  padding: 7px 8px;
+  color: #152431;
+  background: #b9ddf8;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: .06em;
+  text-align: center;
+}
+
+.service-plan-kicker {
+  margin: 0 0 15px;
+  color: #666;
+  font-family: "IBM Plex Mono", ui-monospace, monospace;
+  font-size: 10px;
+  letter-spacing: .12em;
+}
+
+.service-plan h2 {
+  min-height: 54px;
+  margin: 0 0 8px;
+  color: #111;
+  font-size: 21px;
+  font-weight: 500;
+  line-height: 1.3;
+}
+
+.service-plan-subtitle {
+  min-height: 48px;
+  margin: 0;
+  color: #666;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.service-price {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 7px;
+  margin: 22px 0 18px;
+}
+
+.service-price strong {
+  color: #111;
+  font-size: clamp(26px, 2.4vw, 34px);
+  font-weight: 500;
+  letter-spacing: -.05em;
+}
+
+.service-price span { color: #666; font-size: 12px; }
+
+.service-buy-button {
+  display: flex;
+  min-height: 44px;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  width: 100%;
+  margin-top: 0;
+  padding: 10px 15px;
+  border: 1px solid #111;
+  border-radius: 999px;
+  color: #111;
+  background: #ffe500;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background .2s ease, transform .2s ease, opacity .2s ease;
+}
+
+.service-buy-button:hover:not(:disabled) {
+  background: #f3d900;
+  transform: translateY(-1px);
+}
+
+.service-buy-button:disabled { cursor: wait; opacity: .58; }
+.service-buy-button:focus-visible,
+.services-navigation button:focus-visible {
+  outline: 2px solid #111;
+  outline-offset: 3px;
+}
+
+.service-includes {
+  margin-top: 26px;
+  padding-top: 20px;
+  border-top: 1px solid #e4e4e4;
+}
+
+.service-includes h3 {
+  margin: 0 0 12px;
+  color: #222;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.service-includes ul {
+  display: grid;
+  gap: 9px;
+  margin: 0;
+  padding-left: 18px;
+  color: #555;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.services-carousel-footer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  min-height: 24px;
+  color: #333;
+}
+
+.services-carousel-dots { color: #111; }
+.services-carousel-counter { min-width: 48px; color: #555; font-size: 11px; }
+.services-carousel-counter span { color: #999; }
+
+.carousel-arrow {
+  position: absolute;
+  z-index: 2;
+  top: 50%;
+  display: grid;
+  width: 38px;
+  height: 38px;
+  place-items: center;
+  border: 1px solid #d5d5d5;
+  border-radius: 50%;
+  color: #111;
+  background: #fff;
+  cursor: pointer;
+  transform: translateY(-50%);
+}
+
+.carousel-arrow:hover { background: #f5f5f5; }
+.carousel-previous { left: 0; }
+.carousel-next { right: 0; }
+
+.services-payment-note {
+  margin: 20px 42px 0;
+  color: #777;
+  font-size: 11px;
+  line-height: 1.7;
+}
+
+.services-status {
+  margin: 16px 42px 0;
+  color: #222;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.services-status:empty { display: none; }
+
+.manage-subscription {
+  max-width: 360px;
+  margin: 14px 42px 0;
+}
+
+.services-contact {
+  margin: 22px 42px 0;
+  color: #666;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.services-contact a {
+  color: #111;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+@media (max-width: 860px) {
+  .services-carousel-slide { flex-basis: 100%; }
+  .service-plan { min-height: 420px; }
+  .service-price strong { font-size: 34px; }
+}
+
+@media (max-width: 600px) {
+  .services-topbar { align-items: flex-start; padding: 14px 16px; }
+  .services-brand { gap: 8px; font-size: 9px; }
+  .services-brand-mark { width: 32px; height: 32px; }
+  .services-navigation { flex-wrap: wrap; justify-content: flex-end; gap: 9px 12px; }
+  .services-navigation a { font-size: 11px; }
+  .services-navigation button { min-height: 34px; padding: 0 14px; font-size: 11px; }
+  .services-main { padding: 54px 16px 48px; }
+  .services-heading { margin-bottom: 28px; }
+  .services-heading h1 { font-size: clamp(36px, 10vw, 48px); }
+  .services-heading > p:last-child { font-size: 14px; }
+  .services-carousel { padding: 0 34px; }
+  .service-plan { min-height: 430px; padding: 25px 20px; }
+  .service-recommendation { margin: -25px -20px 22px; }
+  .services-payment-note,
+  .services-status,
+  .manage-subscription,
+  .services-contact { margin-right: 0; margin-left: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .service-buy-button { transition: none; }
+}

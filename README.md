@@ -66,7 +66,7 @@ The checkout amounts are defined server-side: Starter is â‚¹1,999 once, Pro is â
 
 ## Deploying to Vercel
 
-The repository root is the Vercel project root. `vercel.json` builds the Vite frontend as static assets and routes `/api/*` to the Express API function. The API uses the same-origin domain for sessions and OAuth callbacks.
+The repository root is the Vercel project root. `vercel.json` configures separate Vite frontend and Express backend services, routing `/api/*` to Express and other paths to the frontend on the same origin. The API uses the same-origin domain for sessions and OAuth callbacks.
 
 1. Connect the private GitHub repository to Vercel.
 2. Create a hosted PostgreSQL database (for example, through Vercel's Neon integration). Do not use the local Docker `DATABASE_URL`.

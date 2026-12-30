@@ -1019,16 +1019,7 @@ app.use((error: unknown, _req: express.Request, res: express.Response, _next: ex
 
 const port = Number(process.env.PORT || 4000);
 
-export function handleVercelRequest(req: express.Request, res: express.Response) {
-  const requestUrl = new URL(req.url, `https://${req.get("host") || "localhost"}`);
-  const apiPath = requestUrl.searchParams.get("__path");
-  if (apiPath !== null) {
-    requestUrl.searchParams.delete("__path");
-    const query = requestUrl.searchParams.toString();
-    req.url = `/api/${apiPath}${query ? `?${query}` : ""}`;
-  }
-  return app(req, res);
-}
+export default app;
 
 if (require.main === module) {
   app.listen(port, () => console.log(`ProfitPilot API listening on http://localhost:${port}`));
